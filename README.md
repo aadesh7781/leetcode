@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/aadesh7781/leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/aadesh7781/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/aadesh7781/leetcode/tree/master/0141-linked-list-cycle) |
+| [0707-design-linked-list](https://github.com/aadesh7781/leetcode/tree/master/0707-design-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aadesh7781/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Matrix
 |  |
@@ -223,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/aadesh7781/leetcode/tree/master/0141-linked-list-cycle) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/aadesh7781/leetcode/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
